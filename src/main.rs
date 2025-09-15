@@ -27,9 +27,9 @@ impl Size {
 
         Some(Size {
             bytes: format!("{:.0} bytes", bytes),
-            kilobytes: format!("{:.2} KB", bytes / 1000.0),
-            megabytes: format!("{:.2} MB", bytes / 1_000_000.0),
-            gigabytes: format!("{:.2} GB", bytes / 1_000_000_000.0),
+            kilobytes: format!("{:.2} kilobytes", bytes / 1000.0),
+            megabytes: format!("{:.2} megabytes", bytes / 1_000_000.0),
+            gigabytes: format!("{:.2} gigabytes", bytes / 1_000_000_000.0),
         })
     }
 }
